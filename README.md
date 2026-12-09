@@ -40,3 +40,9 @@ Project Outcome
 Successfully designed, fabricated and assembled a working electric two-wheeler as a team of 9 members.
 
 Institution: Karpagam Institutions
+
+## Project Gallery
+
+### Chassis Fabrication and Assembly
+
+![EV Bike Fabrication](IMG-20260810-WA0076.jpeg)
