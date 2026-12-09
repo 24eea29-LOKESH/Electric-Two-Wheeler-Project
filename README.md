@@ -50,3 +50,7 @@ Institution: Karpagam Institutions
 ### Chassis Welding and Fabrication
 
 ![EV Bike Welding](IMG-20260811-WA0017.jpg)
+
+### Chassis Grinding and Welding Work
+
+![EV Bike Fabrication](IMG-20260811-WA0055.jpg)
